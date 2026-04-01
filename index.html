@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Real Upvote League</title>
+  <meta name="description" content="Official style hub for the Real Upvote League with standings, rosters, schedule, draft board, and future picks." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="site-shell">
+    <header class="topbar">
+      <div class="brand-wrap">
+        <div class="brand-mark">RUL</div>
+        <div>
+          <div class="eyebrow">League Hub</div>
+          <div class="brand-name">Real Upvote League</div>
+        </div>
+      </div>
+      <nav class="nav-links">
+        <a href="#standings">Standings</a>
+        <a href="#teams">Teams</a>
+        <a href="#schedule">Schedule</a>
+        <a href="#draft">Draft</a>
+        <a href="#picks">Future Picks</a>
+      </nav>
+      <a class="top-button" href="#schedule">View Week 1</a>
+    </header>
+
+    <main>
+      <section class="hero section-card hero-card">
+        <div class="hero-copy">
+          <div class="eyebrow accent">Season 2025</div>
+          <h1>Built like a real league site, not a white box.</h1>
+          <p>
+            Standings, teams, rosters, weekly matchups, the 2025 draft board, and future picks all in one cleaner and more user friendly layout.
+          </p>
+          <div class="hero-actions">
+            <a class="primary-btn" href="#standings">Open standings</a>
+            <a class="secondary-btn" href="#teams">Browse teams</a>
+          </div>
+        </div>
+        <div class="hero-stats">
+          <div class="stat-card glow-blue">
+            <div class="stat-label">Teams</div>
+            <div class="stat-value">8</div>
+          </div>
+          <div class="stat-card glow-pink">
+            <div class="stat-label">Weeks</div>
+            <div class="stat-value">8</div>
+          </div>
+          <div class="stat-card glow-gold">
+            <div class="stat-label">Draft Picks</div>
+            <div class="stat-value">48</div>
+          </div>
+          <div class="stat-card glow-green">
+            <div class="stat-label">Conferences</div>
+            <div class="stat-value">2</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-card info-ribbon">
+        <div><span class="ribbon-label">Current status</span> Opening records start at 0 to 0 from the league menu.</div>
+        <div><span class="ribbon-label">Quick note</span> A few names were cleaned where the PDF text was messy.</div>
+      </section>
+
+      <section id="standings" class="content-section">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow">Season table</div>
+            <h2>Standings</h2>
+          </div>
+          <p>Sorted by conference with overall and conference records.</p>
+        </div>
+        <div class="standings-grid" id="standingsGrid"></div>
+      </section>
+
+      <section class="content-section split-feature">
+        <div class="section-card featured-card">
+          <div class="eyebrow">Featured slate</div>
+          <h2>Opening weekend</h2>
+          <div class="featured-matchups" id="featuredMatchups"></div>
+        </div>
+        <div class="section-card leaders-card">
+          <div class="eyebrow">League format</div>
+          <h2>Fast league view</h2>
+          <div class="leader-row"><span>East</span><strong>Kitties, Voltage, Mammoths, Phantoms</strong></div>
+          <div class="leader-row"><span>West</span><strong>Vampires, Bandits, Reapers, Angels</strong></div>
+          <div class="leader-row"><span>Draft</span><strong>6 rounds and 48 picks</strong></div>
+          <div class="leader-row"><span>Break</span><strong>All Star on May 9</strong></div>
+          <div class="leader-row"><span>Site feel</span><strong>Dark, cleaner, easier to scan</strong></div>
+        </div>
+      </section>
+
+      <section id="teams" class="content-section">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow">League clubs</div>
+            <h2>Teams and rosters</h2>
+          </div>
+          <p>Tap a team card to jump to its roster.</p>
+        </div>
+        <div class="team-filter-row" id="teamFilterRow"></div>
+        <div class="team-grid" id="teamGrid"></div>
+      </section>
+
+      <section id="schedule" class="content-section">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow">Season calendar</div>
+            <h2>Weekly schedule</h2>
+          </div>
+          <p>Every matchup grouped by week with tags for conference and non conference games.</p>
+        </div>
+        <div class="week-tabs" id="weekTabs"></div>
+        <div class="schedule-panel" id="schedulePanel"></div>
+      </section>
+
+      <section id="draft" class="content-section">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow">Incoming class</div>
+            <h2>2025 draft board</h2>
+          </div>
+          <p>A cleaner table view for all six rounds.</p>
+        </div>
+        <div class="section-card table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Pick</th>
+                <th>Round</th>
+                <th>Team</th>
+                <th>Selection</th>
+              </tr>
+            </thead>
+            <tbody id="draftBody"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <section id="picks" class="content-section">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow">Trade assets</div>
+            <h2>Future picks</h2>
+          </div>
+          <p>S2 pick ownership pulled into quick cards.</p>
+        </div>
+        <div class="future-picks-grid" id="futurePicksGrid"></div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div>
+        <div class="brand-name">Real Upvote League</div>
+        <p>Custom Vercel ready static site package.</p>
+      </div>
+      <div class="footer-note">Made from your uploaded league menu PDF.</div>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
